@@ -17,7 +17,7 @@ This ZIP file contains:
 
 ## Files and variables
 
-For this code to run you will need **raw_data.csv**, which is in the ZIP file. 
+For this code to run you will need **raw_data.csv**, which is in the [ZIP file] (https://github.com/leejasminehana/SWBio_individual_project/blob/main/plant_pollinator_interactions_data.zip). 
 
 ### Variables:
 - Year: Year sample was taken 
@@ -52,7 +52,7 @@ Analysis was conducted in Python using the Google Colab interface.
 (Code.ipynb) in repository. 
 
 ### Input files: 
-(raw_data.csv). The beginning of the code downloads the ZIP file from this repository and extracts the csv. The raw data csv can also be downloaded directly from the ZIP in the repository. 
+(raw_data.csv). The beginning of the code downloads the [ZIP file] (https://github.com/leejasminehana/SWBio_individual_project/blob/main/plant_pollinator_interactions_data.zip) from this repository and extracts the csv. The raw data csv can also be downloaded directly from the ZIP in the repository. 
 
 ## Reproducing the analysis: 
 (Code.ipynb) can be run in any interface that reads Python and does not have any known errors. 
