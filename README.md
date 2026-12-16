@@ -49,7 +49,7 @@ Analysis was conducted in Python using the Google Colab interface.
 - from sklearn.ensemble import RandomForestClassifier
 
 ### Code file: 
-(Code.ipynb) in repository. 
+(SWBio_individual_assessment_plant_pollinator_interactions.ipynb) in repository. 
 
 ### Input files: 
 (raw_data.csv). The beginning of the code downloads the [ZIP file] (https://github.com/leejasminehana/SWBio_individual_project/blob/main/plant_pollinator_interactions_data.zip) from this repository and extracts the csv. The raw data csv can also be downloaded directly from the ZIP in the repository. 
